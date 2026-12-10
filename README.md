@@ -5,6 +5,7 @@ Web scraping enthusiast. AI visibility. Python tools and comparison datasets tha
 ## AI visibility and answer engines
 
 - [best-ai-search-engines](https://github.com/SharonVivenix/best-ai-search-engines): route a job or budget to an AI search engine.
+- [best-ai-optimization-tools](https://github.com/SharonVivenix/best-ai-optimization-tools): AI visibility tools scored on a seven step loop.
 - [best-ai-seo-tools](https://github.com/SharonVivenix/best-ai-seo-tools): AI SEO tools filed by stack layer.
 - [best-aeo-tracking-tools](https://github.com/SharonVivenix/best-aeo-tracking-tools): AEO tracking tools compared by where they measure.
 - [best-generative-optimization-tools](https://github.com/SharonVivenix/best-generative-optimization-tools): a YAML dataset with a CLI that picks a plan by budget.
