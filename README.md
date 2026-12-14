@@ -10,6 +10,7 @@ Web scraping enthusiast. AI visibility. Python tools and comparison datasets tha
 - [best-aeo-tracking-tools](https://github.com/SharonVivenix/best-aeo-tracking-tools): AEO tracking tools compared by where they measure.
 - [best-generative-optimization-tools](https://github.com/SharonVivenix/best-generative-optimization-tools): a YAML dataset with a CLI that picks a plan by budget.
 - [best-llm-tracking-tools](https://github.com/SharonVivenix/best-llm-tracking-tools): cost per 1,000 answers and sample size.
+- [best-tools-for-tracking-llm-visibility](https://github.com/SharonVivenix/best-tools-for-tracking-llm-visibility): LLM visibility tools filtered by four questions with a shell script.
 - [best-claude-seo-tracking-tools](https://github.com/SharonVivenix/best-claude-seo-tracking-tools): tracking Claude web search answers.
 - [best-claude-seo-agencies](https://github.com/SharonVivenix/best-claude-seo-agencies): an evidence ledger plus a Claude crawler access audit.
 - [best-grok-tracking-tools](https://github.com/SharonVivenix/best-grok-tracking-tools): Grok tracking priced by the plan that includes it.
